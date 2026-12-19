@@ -136,7 +136,7 @@ def test_upload_ask_stream_and_conversation_persistence(tmp_path: Path) -> None:
 
     up = client.post(
         "/upload",
-        files={"file": ("doc3.txt", b"PayFlow uses Python and AWS.", "text/plain")},
+        files={"file": ("doc3.txt", b"PayFlow uses Python and AWS technologies.", "text/plain")},
     )
     assert up.status_code == 200
     assert up.json()["document"]["filename"] == "doc3.txt"
