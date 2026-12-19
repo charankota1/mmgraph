@@ -1,0 +1,11 @@
+Platform Portfolio and Enterprise Deployments
+
+Vertex Labs built the MedPulse platform to process continuous patient vitals and flag early deterioration alerts for intensive care units. The MedPulse platform was launched commercially in 2024 and handles over 45,000 sensor events per second during peak hospital hours.
+
+Vertex Labs also built the ClaimGuard system for automated hospital billing verification and fraud detection. ClaimGuard integrates directly with MedPulse to verify ICU procedure codes before submitting insurance claims.
+
+Nimbus Health adopted MedPulse in 2025 to modernize emergency triage across fourteen hospitals in Washington and Oregon. Under the same agreement, Nimbus Health partnered with Vertex Labs to co-develop the CareBridge intake portal for outpatient clinics.
+
+EuroCare Systems signed a multi-year rollout contract in 2025 to deploy ClaimGuard across its partner hospitals in Berlin and Paris. EuroCare Systems chose ClaimGuard because it reduced manual billing rejections by 38 percent during a six-month pilot.
+
+CareBridge is operated jointly by Nimbus Health and Vertex Labs and feeds anonymized summary statistics back into MedPulse for seasonal capacity forecasting.

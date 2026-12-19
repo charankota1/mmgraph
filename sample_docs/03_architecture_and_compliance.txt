@@ -1,0 +1,9 @@
+Technical Architecture and Compliance Specifications
+
+The MedPulse platform uses Python, FastAPI, Apache Kafka, and PyTorch for real-time telemetry ingestion and anomaly scoring. MedPulse stores structured patient timelines in PostgreSQL, caches active alerts in Redis, and runs on Kubernetes inside Amazon Web Services.
+
+ClaimGuard uses Java, Spring Boot, PostgreSQL, and Apache Airflow to validate billing rules and orchestrate overnight reconciliation pipelines. ClaimGuard is deployed on Google Cloud Platform in the Frankfurt region for European clients and uses HashiCorp Vault for secrets management.
+
+The CareBridge portal uses TypeScript, React, GraphQL, and Amazon Web Services to power multilingual patient check-in forms and appointment scheduling. CareBridge syncs with hospital EHR systems using the HL7 FHIR standard.
+
+Compliance requirements vary by client and deployment region. Nimbus Health requires HIPAA and SOC 2 Type II compliance for all workloads processing patient data in the United States. EuroCare Systems mandates GDPR compliance across Germany and France. The Frankfurt cloud region holds ISO-27001 certification, and all Vertex Labs platforms enforce TLS 1.3 encryption and role-based access control.

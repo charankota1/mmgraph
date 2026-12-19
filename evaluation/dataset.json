@@ -1,0 +1,64 @@
+{
+  "corpus": [
+    {
+      "filename": "doc1_people.txt",
+      "content": "Ravi worked at Infosys as a senior backend engineer in Bengaluru. Priya leads the RiskCore initiative at Infosys. Arjun is a staff SRE at FinStack."
+    },
+    {
+      "filename": "doc2_projects.txt",
+      "content": "Infosys built the PayFlow app for real-time merchant settlements. Infosys also developed RiskCore for automated fraud scoring. FinStack built LedgerSync to reconcile cross-border invoices."
+    },
+    {
+      "filename": "doc3_tech.txt",
+      "content": "PayFlow uses Python and AWS for its core services. RiskCore uses Scala and Apache Kafka on Google Cloud. LedgerSync uses Go, PostgreSQL, and Kubernetes."
+    },
+    {
+      "filename": "doc4_partners.txt",
+      "content": "NovaBank adopted PayFlow in 2024 to modernize retail checkout. MetroPay partnered with FinStack to deploy LedgerSync across Europe. ApexRetail migrated to RiskCore in London."
+    },
+    {
+      "filename": "doc5_metrics.txt",
+      "content": "PayFlow processes 12,000 transactions per second with 99.95% uptime. RiskCore reduced false-positive alerts by 32% at ApexRetail. LedgerSync operates inside the Frankfurt data center."
+    },
+    {
+      "filename": "doc6_compliance.txt",
+      "content": "NovaBank requires PCI-DSS compliance for its checkout stack. ApexRetail adheres to GDPR standards across London and Paris. The Frankfurt data center holds ISO-27001 certification."
+    }
+  ],
+  "triples_seed": [
+    {"doc": "doc1_people.txt", "entities": [["Ravi","PERSON"],["Infosys","ORG"],["Bengaluru","LOCATION"],["Priya","PERSON"],["RiskCore","PROJECT"],["Arjun","PERSON"],["FinStack","ORG"]], "relations": [["Ravi","worked_at","Infosys"],["Ravi","located_in","Bengaluru"],["Priya","leads","RiskCore"],["Priya","worked_at","Infosys"],["Arjun","worked_at","FinStack"]]},
+    {"doc": "doc2_projects.txt", "entities": [["Infosys","ORG"],["PayFlow","PROJECT"],["RiskCore","PROJECT"],["FinStack","ORG"],["LedgerSync","PROJECT"]], "relations": [["Infosys","built","PayFlow"],["Infosys","built","RiskCore"],["FinStack","built","LedgerSync"]]},
+    {"doc": "doc3_tech.txt", "entities": [["PayFlow","PROJECT"],["Python","TECHNOLOGY"],["AWS","TECHNOLOGY"],["RiskCore","PROJECT"],["Scala","TECHNOLOGY"],["Apache Kafka","TECHNOLOGY"],["Google Cloud","TECHNOLOGY"],["LedgerSync","PROJECT"],["Go","TECHNOLOGY"],["PostgreSQL","TECHNOLOGY"],["Kubernetes","TECHNOLOGY"]], "relations": [["PayFlow","uses","Python"],["PayFlow","uses","AWS"],["RiskCore","uses","Scala"],["RiskCore","uses","Apache Kafka"],["RiskCore","deployed_on","Google Cloud"],["LedgerSync","uses","Go"],["LedgerSync","uses","PostgreSQL"],["LedgerSync","uses","Kubernetes"]]},
+    {"doc": "doc4_partners.txt", "entities": [["NovaBank","ORG"],["PayFlow","PROJECT"],["2024","DATE"],["MetroPay","ORG"],["FinStack","ORG"],["LedgerSync","PROJECT"],["Europe","LOCATION"],["ApexRetail","ORG"],["RiskCore","PROJECT"],["London","LOCATION"]], "relations": [["NovaBank","adopted","PayFlow"],["PayFlow","adopted_in","2024"],["MetroPay","partnered_with","FinStack"],["MetroPay","deploys","LedgerSync"],["LedgerSync","deployed_in","Europe"],["ApexRetail","migrated_to","RiskCore"],["ApexRetail","located_in","London"]]},
+    {"doc": "doc5_metrics.txt", "entities": [["PayFlow","PROJECT"],["RiskCore","PROJECT"],["ApexRetail","ORG"],["LedgerSync","PROJECT"],["Frankfurt","LOCATION"]], "relations": [["PayFlow","handles","12000 TPS"],["RiskCore","reduced_false_positives_at","ApexRetail"],["LedgerSync","operates_in","Frankfurt"]]},
+    {"doc": "doc6_compliance.txt", "entities": [["NovaBank","ORG"],["PCI-DSS","CONCEPT"],["ApexRetail","ORG"],["GDPR","CONCEPT"],["London","LOCATION"],["Paris","LOCATION"],["Frankfurt","LOCATION"],["ISO-27001","CONCEPT"]], "relations": [["NovaBank","requires","PCI-DSS"],["ApexRetail","adheres_to","GDPR"],["ApexRetail","operates_in","London"],["ApexRetail","operates_in","Paris"],["Frankfurt","holds","ISO-27001"]]}
+  ],
+  "questions": [
+    {"id": "q01", "type": "single-hop", "question": "Where did Ravi work?", "expected_terms": ["Infosys"], "expected_docs": ["doc1_people.txt"]},
+    {"id": "q02", "type": "single-hop", "question": "Who leads the RiskCore initiative?", "expected_terms": ["Priya"], "expected_docs": ["doc1_people.txt"]},
+    {"id": "q03", "type": "single-hop", "question": "Which company employs Arjun?", "expected_terms": ["FinStack"], "expected_docs": ["doc1_people.txt"]},
+    {"id": "q04", "type": "single-hop", "question": "Which city is Ravi based in?", "expected_terms": ["Bengaluru"], "expected_docs": ["doc1_people.txt"]},
+    {"id": "q05", "type": "single-hop", "question": "Which organization built the PayFlow app?", "expected_terms": ["Infosys"], "expected_docs": ["doc2_projects.txt"]},
+    {"id": "q06", "type": "single-hop", "question": "Which technologies does PayFlow use?", "expected_terms": ["Python", "AWS"], "expected_docs": ["doc3_tech.txt"]},
+    {"id": "q07", "type": "single-hop", "question": "What cloud platform runs RiskCore?", "expected_terms": ["Google Cloud"], "expected_docs": ["doc3_tech.txt"]},
+    {"id": "q08", "type": "single-hop", "question": "What database does LedgerSync use?", "expected_terms": ["PostgreSQL"], "expected_docs": ["doc3_tech.txt"]},
+    {"id": "q09", "type": "single-hop", "question": "When did NovaBank adopt PayFlow?", "expected_terms": ["2024"], "expected_docs": ["doc4_partners.txt"]},
+    {"id": "q10", "type": "single-hop", "question": "Which compliance standard does NovaBank require?", "expected_terms": ["PCI-DSS"], "expected_docs": ["doc6_compliance.txt"]},
+    {"id": "q11", "type": "single-hop", "question": "What certification does the Frankfurt data center hold?", "expected_terms": ["ISO-27001"], "expected_docs": ["doc6_compliance.txt"]},
+    {"id": "q12", "type": "single-hop", "question": "Where does LedgerSync operate?", "expected_terms": ["Frankfurt"], "expected_docs": ["doc5_metrics.txt"]},
+    {"id": "q13", "type": "multi-hop", "question": "What technologies were used in projects connected to Ravi's employer?", "expected_terms": ["Python", "AWS"], "expected_docs": ["doc1_people.txt", "doc2_projects.txt", "doc3_tech.txt"]},
+    {"id": "q14", "type": "multi-hop", "question": "Which technologies power the project led by Priya?", "expected_terms": ["Scala", "Apache Kafka"], "expected_docs": ["doc1_people.txt", "doc3_tech.txt"]},
+    {"id": "q15", "type": "multi-hop", "question": "Which technologies are used by the platform built by Arjun's employer?", "expected_terms": ["Go", "PostgreSQL", "Kubernetes"], "expected_docs": ["doc1_people.txt", "doc2_projects.txt", "doc3_tech.txt"]},
+    {"id": "q16", "type": "multi-hop", "question": "Which compliance requirement applies to the bank that adopted PayFlow?", "expected_terms": ["PCI-DSS"], "expected_docs": ["doc4_partners.txt", "doc6_compliance.txt"]},
+    {"id": "q17", "type": "multi-hop", "question": "What certification covers the data center where LedgerSync operates?", "expected_terms": ["ISO-27001"], "expected_docs": ["doc5_metrics.txt", "doc6_compliance.txt"]},
+    {"id": "q18", "type": "multi-hop", "question": "Which compliance standard applies to the company that migrated to RiskCore?", "expected_terms": ["GDPR"], "expected_docs": ["doc4_partners.txt", "doc6_compliance.txt"]},
+    {"id": "q19", "type": "multi-hop", "question": "Which bank adopted the app built by Ravi's employer?", "expected_terms": ["NovaBank"], "expected_docs": ["doc1_people.txt", "doc2_projects.txt", "doc4_partners.txt"]},
+    {"id": "q20", "type": "multi-hop", "question": "Which organization partnered with Arjun's employer?", "expected_terms": ["MetroPay"], "expected_docs": ["doc1_people.txt", "doc4_partners.txt"]},
+    {"id": "q21", "type": "multi-hop", "question": "Which cloud platform supports the project used by ApexRetail?", "expected_terms": ["Google Cloud"], "expected_docs": ["doc3_tech.txt", "doc4_partners.txt"]},
+    {"id": "q22", "type": "multi-hop", "question": "What is the certification of the data center used by MetroPay's deployed system?", "expected_terms": ["ISO-27001"], "expected_docs": ["doc4_partners.txt", "doc5_metrics.txt", "doc6_compliance.txt"]},
+    {"id": "q23", "type": "multi-hop", "question": "Which company handles both PayFlow and RiskCore?", "expected_terms": ["Infosys"], "expected_docs": ["doc2_projects.txt"]},
+    {"id": "q24", "type": "multi-hop", "question": "Which project led by Priya reduced false positives at ApexRetail?", "expected_terms": ["RiskCore"], "expected_docs": ["doc1_people.txt", "doc5_metrics.txt"]},
+    {"id": "q25", "type": "multi-hop", "question": "Which standards apply to customers of Infosys-built apps?", "expected_terms": ["PCI-DSS", "GDPR"], "expected_docs": ["doc2_projects.txt", "doc4_partners.txt", "doc6_compliance.txt"]},
+    {"id": "q26", "type": "multi-hop", "question": "In which city does the company deploying LedgerSync run through Frankfurt?", "expected_terms": ["Frankfurt"], "expected_docs": ["doc4_partners.txt", "doc5_metrics.txt"]}
+  ]
+}

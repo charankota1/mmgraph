@@ -1,0 +1,9 @@
+Organization Directory and Leadership Roster
+
+Meera Nair works as the Principal Systems Architect at Vertex Labs in Hyderabad. She reports directly to Vikram Rao, who serves as Vice President of Engineering at Vertex Labs. Meera leads the Core AI Architecture Group responsible for all clinical data platforms built by the company.
+
+Daniel Kim is a Staff Machine Learning Engineer employed by Nimbus Health in Seattle. He collaborates with Sarah Patel, who is the Chief Product Officer at Nimbus Health. Nimbus Health focuses on hospital analytics and preventive care workflows across North America.
+
+Ananya Sharma works as a Lead Security Engineer at Vertex Labs in Bengaluru. She advises both engineering teams on encryption standards, cloud access policies, and regulatory readiness for enterprise hospital deployments.
+
+Tomasz Nowak is a Senior Platform Consultant at EuroCare Systems in Berlin. He coordinates regional hospital rollouts across Germany and France and reports to Elena Rossi, Director of Clinical Operations at EuroCare Systems.

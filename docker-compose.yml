@@ -1,0 +1,28 @@
+services:
+  graphlens:
+    build: .
+    container_name: graphlens-app
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env.example
+    environment:
+      - OLLAMA_BASE_URL=http://ollama:11434
+      - DATA_DIR=/app/data
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
+
+  # Optional local LLM service. Enable with: docker compose --profile ollama up -d
+  ollama:
+    image: ollama/ollama:latest
+    container_name: graphlens-ollama
+    profiles: ["ollama"]
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    restart: unless-stopped
+
+volumes:
+  ollama_data:
